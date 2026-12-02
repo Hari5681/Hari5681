@@ -1,19 +1,5 @@
-<div align="center">
+I’m Hari, an electronics and communication engineering student. I build Android apps and experiment with sensors.
 
-# Bothsa Hari Krishna
+I’m currently building **ROAM AI**, an offline-first Android app for planning trips, using Kotlin and Jetpack Compose.
 
-**Electronics & Communication Engineering Student**
-
-*Interested in the ideas that connect hardware, software and design.*
-
-</div>
-
-### A little about me
-
-I'm learning to build Android apps and exploring how code works with electronics. I enjoy creating simple things, understanding the details, and improving with each project.
-
-### My toolkit
-
-`Kotlin` · `Jetpack Compose` · `Python` · `IoT` · `AI tools`
-
-Currently building my skills and looking for internship opportunities.
+Open to Android and embedded systems internships. [Browse my repositories](https://github.com/Hari5681?tab=repositories).
