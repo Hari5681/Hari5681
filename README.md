@@ -1,31 +1,23 @@
-<p align="center">
-  <img src="retro/banner.gif" alt="Hari Online — Personal Homepage" width="560">
-</p>
+<div align="center">
 
-<br>
+# Bothsa Hari Krishna
 
-<p>
-  <img src="retro/terminal.gif" alt="" width="64" align="middle">
-  I build Android apps and experiment with electronics.
-  <img src="retro/satellite.gif" alt="" width="64" align="middle">
-</p>
+**Electronics & Communication Engineering Student**
 
-<p align="center">
-  <img src="retro/construction.gif" alt="Site under construction" width="560">
-</p>
+*Building at the intersection of hardware, software and design.*
 
-<br>
+</div>
 
-I'm Hari, an electronics and communication engineering student. My current project is **ROAM AI**, an offline-first Android travel planner built with Kotlin and Jetpack Compose.
+### Hi, I'm Hari.
 
-Open to Android and embedded systems internships. [Browse my repositories](https://github.com/Hari5681?tab=repositories).
+I enjoy turning ideas into useful projects. I'm learning Android development with **Kotlin and Jetpack Compose**, exploring electronics, and getting better at building software I can explain and improve.
 
-<p>
-  <img src="retro/android.png" alt="Android" width="112">
-  <img src="retro/kotlin.png" alt="Kotlin" width="112">
-  <img src="retro/ece-lab.png" alt="ECE Lab" width="112">
-</p>
+### Projects & interests
 
-<p align="center">
-  <img src="retro/flames.gif" alt="" width="560">
-</p>
+- **[OpenEvidence India](https://github.com/Hari5681/openevidence-india)** — exploring official data with Python, APIs and source tracking
+- **ROAM AI** — an Android travel-planning app I'm developing
+- **Electronics & IoT** — interested in sensors, embedded systems and practical prototypes
+
+**Learning:** `Kotlin` · `Jetpack Compose` · `Python` · `IoT` · `AI tools`
+
+**Open to internships and hands-on engineering opportunities.**
